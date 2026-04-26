@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲ್ಸ</string>
+    <string name="directory_title">ಮನೆ-ಕೆಲ್ಸ ಡಿಜಿಟಲ್ ನಾಕಾ</string>
+    <string name="directory_subtitle">ಇಂದು ಲಭ್ಯ ಇರುವ ಸ್ಥಳೀಯ ಕೆಲಸಗಾರರು</string>
+    <string name="resident_mode">ಮನೆಮಾಲೀಕ</string>
+    <string name="worker_mode">ಕೆಲಸಗಾರ</string>
+    <string name="enter_area">ನಿಮ್ಮ ರಸ್ತೆ/ಏರಿಯಾ ಬರೆಯಿರಿ</string>
+    <string name="available_workers">ಹತ್ತಿರದ ಲಭ್ಯ ಕೆಲಸಗಾರರು</string>
+    <string name="worker_profile">ಕೆಲಸಗಾರರ ಪ್ರೊಫೈಲ್</string>
+    <string name="worker_id">ಕೆಲಸಗಾರ ಐಡಿ</string>
+    <string name="worker_name">ಹೆಸರು</string>
+    <string name="phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="skill_type">ಕೌಶಲ್ಯ (ಸ್ವಚ್ಛತೆ/ಗಾರ್ಡನಿಂಗ್)</string>
+    <string name="photo_url">ಫೋಟೋ URL</string>
+    <string name="daily_rate">ದಿನಸಿ ದರ (₹)</string>
+    <string name="area_name">ರಸ್ತೆ/ಏರಿಯಾ ಹೆಸರು</string>
+    <string name="available_today">ಇಂದು ಲಭ್ಯ</string>
+    <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</string>
+    <string name="available_now">ಈಗ ಲಭ್ಯ</string>
+    <string name="not_available">ಇಂದು ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="no_available_workers">ಈ ಪ್ರದೇಶದಲ್ಲಿ ಈಗ ಲಭ್ಯವಿರುವ ಕೆಲಸಗಾರರು ಇಲ್ಲ</string>
+    <string name="call_now">ಕಾಲ್ ಮಾಡಿ</string>
+    <string name="thumbs_up">👍 ವಿಶ್ವಾಸ</string>
+</resources>
